@@ -1,0 +1,25 @@
+:root{ --border:#e9ecef; --muted:#f7f7f9; --ink:#0f0f12; --accent:#6b46ff; }
+html,body{ background:#fff; color:var(--ink); }
+.brand{ font-weight:800; letter-spacing:.3px; display:flex; align-items:center; gap:.6rem;}
+.brand-dot{ width:10px; height:10px; border-radius:999px; background:var(--accent); display:inline-block;}
+.pill{ border:1px solid var(--border); border-radius:999px; padding:.3rem .6rem; background:#fff; font-size:.85rem; }
+.card-soft{ border:1px solid var(--border); border-radius:20px; background:#fff; }
+.shell{ display:flex; min-height:100vh; }
+.sidebar{ width:300px; border-right:1px solid var(--border); position:sticky; top:0; height:100vh; overflow:auto; background:#fff; }
+.sidebar .nav-link{ border-radius:12px; color:#111; display:flex; align-items:center; gap:.6rem; padding:.6rem .75rem; }
+.sidebar .nav-link.active{ background:#f0ecff; color:#4c2bff; border:1px solid #e7e2ff; font-weight:600; }
+.content{ flex:1; min-width:0; }
+.topbar{ border-bottom:1px solid var(--border); position:sticky; top:0; background:#fff; z-index:20; }
+.kpi{ border:1px solid var(--border); border-radius:18px; background:#fff; }
+.table-wrap{ border:1px solid var(--border); border-radius:14px; overflow:auto; }
+.btn-brand{ background:#111; color:#fff; border-radius:12px; }
+.btn-brand:hover{ background:#000; color:#fff; }
+.btn-ghost{ background:#fff; border:1px solid var(--border); border-radius:12px; }
+.badge-soft{ background:#f7f7ff; border:1px solid #ede9ff; color:#4c2bff; }
+.code{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  background:#f7f7f7; border:1px dashed #e5e5e5; border-radius:10px; padding:.6rem .8rem; display:block; }
+.auth{
+  min-height:100vh; display:flex; align-items:center; justify-content:center;
+  background: radial-gradient(70% 60% at 50% 20%, #f6f6ff 0%, #ffffff 60%); padding:2rem;
+}
+@media print{ .sidebar,.topbar,.no-print{ display:none !important; } .content{ padding:0!important; } }
